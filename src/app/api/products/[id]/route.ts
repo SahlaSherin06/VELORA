@@ -8,6 +8,7 @@ export async function GET(
   const { id } = await params;
   const productId = Number(id);
 
+  // checking if id is valid
   if (Number.isNaN(productId)) {
     return NextResponse.json(
       { error: "Invalid product ID." },

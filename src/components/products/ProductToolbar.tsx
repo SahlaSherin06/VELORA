@@ -1,5 +1,6 @@
 "use client";
 
+import { useEffect, useRef, useState } from "react";
 import type { ProductCategory, SortOption } from "@/types/product";
 
 const CATEGORIES: Array<"All" | ProductCategory> = [
@@ -9,6 +10,14 @@ const CATEGORIES: Array<"All" | ProductCategory> = [
   "Shoulder Bags",
   "Clutches",
   "Mini Bags",
+];
+
+const SORT_OPTIONS: Array<{ value: SortOption; label: string }> = [
+  { value: "featured", label: "Featured" },
+  { value: "new-arrivals", label: "New Arrivals" },
+  { value: "rating-desc", label: "Rating: High to Low" },
+  { value: "price-asc", label: "Price: Low to High" },
+  { value: "price-desc", label: "Price: High to Low" },
 ];
 
 interface ProductToolbarProps {
@@ -34,6 +43,38 @@ export function ProductToolbar({
   totalResults,
   isLoading,
 }: ProductToolbarProps) {
+  const [isSortOpen, setIsSortOpen] = useState(false);
+  const sortRef = useRef<HTMLDivElement>(null);
+
+  const activeSortLabel =
+    SORT_OPTIONS.find((option) => option.value === sortBy)?.label ?? "Featured";
+
+  useEffect(() => {
+    if (!isSortOpen) return;
+
+    const handlePointerDown = (event: MouseEvent | TouchEvent) => {
+      if (sortRef.current && !sortRef.current.contains(event.target as Node)) {
+        setIsSortOpen(false);
+      }
+    };
+
+    const handleKeyDown = (event: KeyboardEvent) => {
+      if (event.key === "Escape") {
+        setIsSortOpen(false);
+      }
+    };
+
+    document.addEventListener("mousedown", handlePointerDown);
+    document.addEventListener("touchstart", handlePointerDown);
+    window.addEventListener("keydown", handleKeyDown);
+
+    return () => {
+      document.removeEventListener("mousedown", handlePointerDown);
+      document.removeEventListener("touchstart", handlePointerDown);
+      window.removeEventListener("keydown", handleKeyDown);
+    };
+  }, [isSortOpen]);
+
   return (
     <section
       aria-label="Search, filter, and sort handbags"
@@ -89,25 +130,71 @@ export function ProductToolbar({
               : `${totalResults} ${totalResults === 1 ? "piece" : "pieces"}`}
           </p>
 
-          <div className="flex items-center gap-2">
-            <label
-              htmlFor="price-sort"
-              className="text-xs font-medium uppercase tracking-[0.12em] text-[#6B6560]"
-            >
+          {/* Custom Styled Dropdown (Consistent on Mobile & Desktop) */}
+          <div ref={sortRef} className="relative flex items-center gap-2">
+            <span className="text-xs font-medium uppercase tracking-[0.12em] text-[#6B6560]">
               Sort
-            </label>
-            <select
-              id="price-sort"
-              value={sortBy}
-              onChange={(e) => onSortChange(e.target.value as SortOption)}
-              className="cursor-pointer rounded-full border border-[#D8CFC2] bg-[#FAF8F5] px-4 py-2 text-xs font-medium text-[#181615] outline-none transition-colors focus:border-[#9A7B4F] focus:bg-white"
+            </span>
+
+            <button
+              type="button"
+              onClick={() => setIsSortOpen((prev) => !prev)}
+              aria-haspopup="listbox"
+              aria-expanded={isSortOpen}
+              aria-label={`Sort handbags, current selection ${activeSortLabel}`}
+              className="inline-flex cursor-pointer items-center gap-2 rounded-full border border-[#D8CFC2] bg-[#FAF8F5] px-4 py-2 text-xs font-medium text-[#181615] transition-colors hover:border-[#9A7B4F] focus:border-[#9A7B4F] focus:bg-white focus:outline-none"
             >
-              <option value="featured">Featured</option>
-              <option value="new-arrivals">New Arrivals</option>
-              <option value="rating-desc">Rating: High to Low</option>
-              <option value="price-asc">Price: Low to High</option>
-              <option value="price-desc">Price: High to Low</option>
-            </select>
+              <span>{activeSortLabel}</span>
+              <svg
+                aria-hidden="true"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                strokeWidth="1.8"
+                className={`h-3.5 w-3.5 text-[#6B6560] transition-transform duration-200 ${
+                  isSortOpen ? "rotate-180" : ""
+                }`}
+              >
+                <path
+                  strokeLinecap="round"
+                  strokeLinejoin="round"
+                  d="m19.5 8.25-7.5 7.5-7.5-7.5"
+                />
+              </svg>
+            </button>
+
+            {isSortOpen && (
+              <ul
+                role="listbox"
+                aria-label="Sort options"
+                className="absolute top-full right-0 z-20 mt-2 w-52 rounded-2xl border border-[#E6DFD5] bg-white p-1.5 shadow-lg"
+              >
+                {SORT_OPTIONS.map((option) => {
+                  const isSelected = option.value === sortBy;
+                  return (
+                    <li key={option.value} role="option" aria-selected={isSelected}>
+                      <button
+                        type="button"
+                        onClick={() => {
+                          onSortChange(option.value);
+                          setIsSortOpen(false);
+                        }}
+                        className={`flex w-full cursor-pointer items-center justify-between rounded-xl px-3.5 py-2 text-left text-xs transition-colors ${
+                          isSelected
+                            ? "bg-[#FAF8F5] font-semibold text-[#181615]"
+                            : "text-[#5E5750] hover:bg-[#FAF8F5] hover:text-[#181615]"
+                        }`}
+                      >
+                        <span>{option.label}</span>
+                        {isSelected && (
+                          <span className="text-[#9A7B4F]">&#10003;</span>
+                        )}
+                      </button>
+                    </li>
+                  );
+                })}
+              </ul>
+            )}
           </div>
         </div>
       </div>
