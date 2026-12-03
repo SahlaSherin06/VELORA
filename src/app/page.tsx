@@ -94,7 +94,8 @@ export default function HomePage() {
         selectedCategory === "All" || product.category === selectedCategory;
       const matchesSearch =
         normalizedQuery.length === 0 ||
-        product.name.toLowerCase().includes(normalizedQuery);
+        product.name.toLowerCase().includes(normalizedQuery) ||
+        product.category.toLowerCase().includes(normalizedQuery);
       return matchesCategory && matchesSearch;
     });
 

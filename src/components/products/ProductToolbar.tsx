@@ -84,7 +84,7 @@ export function ProductToolbar({
         {/* Search Input */}
         <div className="relative flex-1 md:max-w-md">
           <label htmlFor="product-search" className="sr-only">
-            Search handbags by name
+            Search handbags by name or category
           </label>
           <svg
             aria-hidden="true"
@@ -105,7 +105,7 @@ export function ProductToolbar({
             type="search"
             value={searchQuery}
             onChange={(e) => onSearchChange(e.target.value)}
-            placeholder="Search by handbag name (e.g. Aurelia, Clutch)..."
+            placeholder="Search by name or category (e.g. Aurelia, Totes)..."
             maxLength={60}
             aria-invalid={Boolean(searchError)}
             className="w-full rounded-full border border-[#D8CFC2] bg-[#FAF8F5] py-2.5 pr-10 pl-10 text-sm text-[#181615] placeholder:text-[#8C8278] outline-none transition-colors focus:border-[#9A7B4F] focus:bg-white"
