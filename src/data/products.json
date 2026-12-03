@@ -7,7 +7,24 @@
     "price": 1850,
     "discountPrice": 1590,
     "category": "Totes",
-    "image": "/images/products/aurelia-tote.png",
+    "image": "/images/products/aurelia-tote.jpg",
+    "images": [
+      {
+        "url": "/images/products/aurelia-tote.jpg",
+        "label": "Studio View",
+        "alt": "Aurelia Structured Calfskin Tote studio front view"
+      },
+      {
+        "url": "/images/products/aurelia-tote-model.jpg",
+        "label": "On Model",
+        "alt": "Woman styling the Aurelia Structured Calfskin Tote in Paris"
+      },
+      {
+        "url": "/images/products/aurelia-tote-detail.jpg",
+        "label": "Material Detail",
+        "alt": "Zoomed-in cognac calfskin leather grain and champagne gold hardware"
+      }
+    ],
     "color": "Cognac Tan",
     "material": "Full-Grain Italian Calfskin",
     "dimensions": "36cm W x 27cm H x 14cm D",
@@ -24,7 +41,24 @@
     "price": 1420,
     "discountPrice": 1195,
     "category": "Crossbody",
-    "image": "/images/products/celeste-crossbody.png",
+    "image": "/images/products/celeste-crossbody.jpg",
+    "images": [
+      {
+        "url": "/images/products/celeste-crossbody.jpg",
+        "label": "Studio View",
+        "alt": "Celeste Quilted Crossbody studio front view"
+      },
+      {
+        "url": "/images/products/celeste-crossbody-model.jpg",
+        "label": "On Model",
+        "alt": "Woman carrying the Celeste Quilted Crossbody in evening city light"
+      },
+      {
+        "url": "/images/products/celeste-crossbody-detail.jpg",
+        "label": "Material Detail",
+        "alt": "Zoomed-in diamond quilted lambskin and woven gold chain detail"
+      }
+    ],
     "color": "Noir Black",
     "material": "Quilted Lambskin Leather",
     "dimensions": "23cm W x 16cm H x 7cm D",
@@ -40,7 +74,19 @@
     "fullDescription": "An heirloom evening piece sculpted in luminous mulberry silk satin. The Seraphina Clutch opens smoothly via an artisanal mother-of-pearl bar clasp and includes a delicate drop-in snake chain for hands-free elegance at black-tie galas.",
     "price": 980,
     "category": "Clutches",
-    "image": "/images/products/seraphina-clutch.png",
+    "image": "/images/products/seraphina-clutch.jpg",
+    "images": [
+      {
+        "url": "/images/products/seraphina-clutch.jpg",
+        "label": "Studio View",
+        "alt": "Seraphina Satin Evening Clutch studio front view"
+      },
+      {
+        "url": "/images/products/seraphina-clutch-detail.jpg",
+        "label": "Material Detail",
+        "alt": "Zoomed-in mulberry silk satin pleats and mother-of-pearl clasp"
+      }
+    ],
     "color": "Champagne Ivory",
     "material": "Mulberry Silk Satin & Brass",
     "dimensions": "22cm W x 12cm H x 5cm D",
@@ -57,7 +103,19 @@
     "price": 1290,
     "discountPrice": 1090,
     "category": "Shoulder Bags",
-    "image": "/images/products/camille-shoulder.png",
+    "image": "/images/products/camille-shoulder.jpg",
+    "images": [
+      {
+        "url": "/images/products/camille-shoulder.jpg",
+        "label": "Studio View",
+        "alt": "Camille Crescent Shoulder Bag studio front view"
+      },
+      {
+        "url": "/images/products/camille-shoulder-detail.jpg",
+        "label": "Material Detail",
+        "alt": "Zoomed-in burgundy pebble calfskin leather and stitching detail"
+      }
+    ],
     "color": "Burgundy Wine",
     "material": "Pebble Calfskin Leather",
     "dimensions": "28cm W x 17cm H x 8cm D",
@@ -72,7 +130,19 @@
     "fullDescription": "Charming in scale yet remarkably poised, the Giselle Mini Top-Handle Bag holds your phone, cardholder, keys, and lip gloss with ease. Constructed from scratch-resistant saffiano leather with satin-finished pale gold hardware.",
     "price": 1150,
     "category": "Mini Bags",
-    "image": "/images/products/giselle-mini.png",
+    "image": "/images/products/giselle-mini.jpg",
+    "images": [
+      {
+        "url": "/images/products/giselle-mini.jpg",
+        "label": "Studio View",
+        "alt": "Giselle Mini Top-Handle Bag studio front view"
+      },
+      {
+        "url": "/images/products/giselle-mini-detail.jpg",
+        "label": "Material Detail",
+        "alt": "Zoomed-in blush rose saffiano calfskin crosshatch texture"
+      }
+    ],
     "color": "Blush Rose",
     "material": "Saffiano Calfskin",
     "dimensions": "19cm W x 15cm H x 9cm D",
@@ -89,7 +159,19 @@
     "price": 2100,
     "discountPrice": 1785,
     "category": "Totes",
-    "image": "/images/products/margaux-tote.png",
+    "image": "/images/products/margaux-tote.jpg",
+    "images": [
+      {
+        "url": "/images/products/margaux-tote.jpg",
+        "label": "Studio View",
+        "alt": "Margaux Belted Suede Tote studio front view"
+      },
+      {
+        "url": "/images/products/margaux-tote-detail.jpg",
+        "label": "Material Detail",
+        "alt": "Zoomed-in espresso taupe calf suede and belted leather detail"
+      }
+    ],
     "color": "Espresso Taupe",
     "material": "Velvet Calf Suede & Calfskin",
     "dimensions": "39cm W x 29cm H x 16cm D",
@@ -104,7 +186,19 @@
     "fullDescription": "Rooted in heritage saddlery, the Elodie Saddle Bag showcases vegetable-tanned box leather that develops a rich patina over time. Equipped with an exterior slip pocket and an adjustable wide shoulder strap.",
     "price": 1540,
     "category": "Crossbody",
-    "image": "/images/products/elodie-saddle.png",
+    "image": "/images/products/elodie-saddle.jpg",
+    "images": [
+      {
+        "url": "/images/products/elodie-saddle.jpg",
+        "label": "Studio View",
+        "alt": "Elodie Equestrian Saddle Bag studio front view"
+      },
+      {
+        "url": "/images/products/elodie-saddle-detail.jpg",
+        "label": "Material Detail",
+        "alt": "Zoomed-in chestnut box calf leather and horseshoe brass clasp"
+      }
+    ],
     "color": "Chestnut Brown",
     "material": "Box Calf Leather",
     "dimensions": "24cm W x 19cm H x 8cm D",
@@ -120,7 +214,19 @@
     "price": 1080,
     "discountPrice": 890,
     "category": "Clutches",
-    "image": "/images/products/vivienne-clutch.png",
+    "image": "/images/products/vivienne-clutch.jpg",
+    "images": [
+      {
+        "url": "/images/products/vivienne-clutch.jpg",
+        "label": "Studio View",
+        "alt": "Vivienne Pleated Frame Clutch studio front view"
+      },
+      {
+        "url": "/images/products/vivienne-clutch-detail.jpg",
+        "label": "Material Detail",
+        "alt": "Zoomed-in rose gold pleated nappa leather texture"
+      }
+    ],
     "color": "Rose Gold",
     "material": "Metallic Nappa Leather",
     "dimensions": "25cm W x 13cm H x 6cm D",
@@ -136,7 +242,19 @@
     "fullDescription": "Effortlessly chic, the Colette Hobo drapes naturally against the body while keeping its poised form. Designed with a bold diamond-cut gold chain handle plus an interchangeable leather strap for versatile styling.",
     "price": 1680,
     "category": "Shoulder Bags",
-    "image": "/images/products/colette-shoulder.png",
+    "image": "/images/products/colette-shoulder.jpg",
+    "images": [
+      {
+        "url": "/images/products/colette-shoulder.jpg",
+        "label": "Studio View",
+        "alt": "Colette Chain Hobo Shoulder Bag studio front view"
+      },
+      {
+        "url": "/images/products/colette-shoulder-detail.jpg",
+        "label": "Material Detail",
+        "alt": "Zoomed-in cream ivory grained calfskin and gold chain links"
+      }
+    ],
     "color": "Cream Ivory",
     "material": "Grained Calfskin Leather",
     "dimensions": "31cm W x 22cm H x 10cm D",
@@ -153,7 +271,19 @@
     "price": 940,
     "discountPrice": 795,
     "category": "Mini Bags",
-    "image": "/images/products/noemi-mini.png",
+    "image": "/images/products/noemi-mini.jpg",
+    "images": [
+      {
+        "url": "/images/products/noemi-mini.jpg",
+        "label": "Studio View",
+        "alt": "Noemi Micro Bucket Bag studio front view"
+      },
+      {
+        "url": "/images/products/noemi-mini-detail.jpg",
+        "label": "Material Detail",
+        "alt": "Zoomed-in sage olive smooth calfskin and braided tassels"
+      }
+    ],
     "color": "Sage Olive",
     "material": "Smooth Calfskin Leather",
     "dimensions": "17cm W x 18cm H x 12cm D",
